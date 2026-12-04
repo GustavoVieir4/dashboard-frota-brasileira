@@ -27,10 +27,13 @@ O projeto será desenvolvido no **Power BI**, com apoio do **Power Query** para 
 
 As publicações também podem ser consultadas nas [estatísticas de frota da Senatran para 2021](https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2021), [2022](https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2022), [2023](https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2023), [2024](https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2024) e [2025](https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2025).
 
+## Preparação e modelagem dos dados
+
+Os cinco arquivos anuais foram importados para o Power BI e tratados com o Power Query. Foram realizadas verificações de valores nulos, duplicidades e tipos de dados, além da consolidação das bases e da criação dos relacionamentos entre a tabela fato e as dimensões de ano e UF.
+
 ## Metodologia prevista
 
 - Utilizar sempre a posição de **dezembro** de cada ano para manter o mesmo recorte temporal.
-- Importar os cinco arquivos, identificar o ano de referência e verificar os tipos numéricos e as totalizações.
 - Somar os veículos por tipo e ano em nível nacional para calcular crescimento absoluto e percentual.
 - Utilizar a coluna de total de veículos de **dezembro de 2025** para classificar os municípios dentro de cada UF e comparar o município líder com a capital.
 - Documentar as verificações de qualidade, as limitações e os resultados antes da publicação do dashboard.
@@ -49,4 +52,9 @@ As publicações também podem ser consultadas nas [estatísticas de frota da Se
 
 ## Andamento
 
-🚧 **Projeto em desenvolvimento.** Os arquivos de origem e a estrutura inicial já foram identificados. A consolidação dos dados, os indicadores, o dashboard e as conclusões serão acrescentados conforme forem efetivamente concluídos.
+🚧 **Projeto em desenvolvimento.**
+
+- [x] Definição do projeto e coleta dos dados.
+- [x] Tratamento, consolidação e modelagem dos dados.
+- [ ] Criação dos indicadores e dashboard.
+- [ ] Resultados e conclusões.
