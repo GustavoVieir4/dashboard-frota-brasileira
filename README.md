@@ -2,22 +2,31 @@
 
 ## Sobre o projeto
 
-Este projeto de **análise de dados e Business Intelligence** tem como objetivo estudar a evolução da frota de veículos registrada no Brasil entre **dezembro de 2021 e dezembro de 2025**, utilizando dados públicos disponibilizados pela **Secretaria Nacional de Trânsito (Senatran)**.
+Projeto de **análise de dados e Business Intelligence** sobre a evolução da frota de veículos registrada no Brasil entre **dezembro de 2021 e dezembro de 2025**, com dados públicos da **Secretaria Nacional de Trânsito (Senatran)**.
 
-A análise usa as planilhas **“02 — Frota por Município e Tipo”** de cada ano. Elas apresentam informações por unidade da federação (UF), município e tipo de veículo, permitindo estudar tanto a evolução da frota nacional quanto a distribuição dos veículos entre municípios.
+Os cinco arquivos anuais de **Frota por Município e Tipo** foram importados no Power BI e preparados no Power Query, com verificações de valores nulos, duplicidades e tipos de dados, consolidação das bases e criação dos relacionamentos.
 
-O projeto será desenvolvido no **Power BI**, com apoio do **Power Query** para preparação dos dados e de **DAX** para os indicadores. Este repositório documentará as fontes, as decisões de tratamento, os resultados e as visualizações conforme forem produzidos.
+## Dashboard
 
-## Perguntas que o projeto pretende responder
+[**Abrir relatório no Power BI**](https://app.powerbi.com/groups/me/reports/d24ef774-0635-4c49-8bdd-d7179c29a76c)
 
-1. **Qual tipo de veículo mais cresceu de dezembro de 2021 para dezembro de 2025?** Comparar o aumento absoluto (número de veículos) e o crescimento percentual de cada categoria.
-2. **As capitais possuem as maiores frotas de veículos de seus respectivos estados?** Usar principalmente os dados de dezembro de 2025 para identificar o município com maior frota em cada UF, verificar a posição da capital e destacar eventuais exceções.
+Publicado em **7 de dezembro de 2026**, no espaço de trabalho pessoal do Power BI. O endereço é do serviço Power BI e o acesso depende de autenticação e das permissões da conta; não é um link público de “Publicar na Web”.
+
+O relatório possui duas páginas:
+
+- **Evolução da Frota:** acompanhamento da frota no período e comparação por tipo de veículo, com indicadores em DAX.
+- **Ranking Municipal:** maiores frotas municipais de 2025, filtro por UF e comparação entre as capitais e os municípios líderes.
+
+## Perguntas da análise
+
+1. Qual tipo de veículo mais cresceu entre dezembro de 2021 e dezembro de 2025, em quantidade e em percentual?
+2. As capitais possuem as maiores frotas de seus respectivos estados?
 
 ## Fonte dos dados
 
-**Fonte oficial:** Senatran — estatísticas públicas da frota de veículos (Renavam). Em cada ano, foi selecionado o arquivo **“02 — Frota por Município e Tipo”**, referente a **dezembro**.
+**Senatran — estatísticas públicas da frota de veículos (Renavam).** Arquivo **“02 — Frota por Município e Tipo”**, referente a dezembro de cada ano.
 
-| Ano de referência | Arquivo oficial |
+| Referência | Arquivo oficial |
 | --- | --- |
 | Dezembro de 2021 | [Frota por Município e Tipo — 2021 (.xls)](https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/dezembro/frota-munic-modelo-dezembro-2021.xls/@@download/file) |
 | Dezembro de 2022 | [Frota por Município e Tipo — 2022 (.xls)](https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/dezembro/frota_munic_modelo_dezembro_2022.xls/@@download/file) |
@@ -25,26 +34,16 @@ O projeto será desenvolvido no **Power BI**, com apoio do **Power Query** para 
 | Dezembro de 2024 | [Frota por Município e Tipo — 2024 (.xlsx)](https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/FrotapormunicipioetipoDezembro2024.xlsx/@@download/file) |
 | Dezembro de 2025 | [Frota por Município e Tipo — 2025 (.xlsx)](https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/arquivos-renavam-2025/FrotaporMunicipioetipoDEZEMBRO2025.xlsx/@@download/file) |
 
-As publicações também podem ser consultadas nas [estatísticas de frota da Senatran para 2021](https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2021), [2022](https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2022), [2023](https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2023), [2024](https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2024) e [2025](https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2025).
+## Metodologia e limitações
 
-## Preparação e modelagem dos dados
-
-Os cinco arquivos anuais foram importados para o Power BI e tratados com o Power Query. Foram realizadas verificações de valores nulos, duplicidades e tipos de dados, além da consolidação das bases e da criação dos relacionamentos entre a tabela fato e as dimensões de ano e UF.
-
-## Metodologia prevista
-
-- Utilizar sempre a posição de **dezembro** de cada ano para manter o mesmo recorte temporal.
-- Somar os veículos por tipo e ano em nível nacional para calcular crescimento absoluto e percentual.
-- Utilizar a coluna de total de veículos de **dezembro de 2025** para classificar os municípios dentro de cada UF e comparar o município líder com a capital.
-- Documentar as verificações de qualidade, as limitações e os resultados antes da publicação do dashboard.
-
-## Limitações dos dados
-
-- A base representa a **frota registrada** em cada data de referência. Não mede diretamente veículos em circulação nem novos emplacamentos durante o ano.
-- Os arquivos não apresentam um identificador municipal comum adequado para conciliar automaticamente os registros entre anos, e existem diferenças de grafia nos nomes dos municípios. Por isso, **não serão feitas correspondências aproximadas entre municípios de anos diferentes**. A comparação das capitais será feita principalmente com a base de 2025, verificando os nomes relevantes dentro de cada UF.
-- A coluna **TOTAL** e as colunas dos tipos de veículo não devem ser somadas em conjunto, pois isso duplicaria a contagem.
-- Registros sem município identificado serão preservados nos totais estaduais e nacionais, quando aplicável, mas não atribuídos arbitrariamente a uma cidade.
-- O Distrito Federal será tratado separadamente na comparação com capitais estaduais.
+- Utilizar a posição de dezembro de cada ano para manter o mesmo recorte temporal.
+- Comparar os veículos por tipo e ano para calcular crescimento absoluto e percentual.
+- Usar a base de dezembro de 2025 para classificar municípios e comparar as capitais dentro de cada UF.
+- A base representa **frota registrada**, não veículos efetivamente em circulação nem novos emplacamentos durante o ano.
+- Não realizar correspondências aproximadas entre municípios de anos diferentes: os arquivos apresentam diferenças de grafia e não possuem identificador municipal comum adequado para essa conciliação.
+- Não somar a coluna **TOTAL** às colunas dos tipos de veículo, para evitar duplicação.
+- Preservar registros sem município identificado nos totais estaduais e nacionais, quando aplicável, sem atribuí-los a uma cidade.
+- Tratar o Distrito Federal separadamente no ranking municipal.
 
 ## Ferramentas
 
@@ -52,9 +51,8 @@ Os cinco arquivos anuais foram importados para o Power BI e tratados com o Power
 
 ## Andamento
 
-🚧 **Projeto em desenvolvimento.**
-
 - [x] Definição do projeto e coleta dos dados.
 - [x] Tratamento, consolidação e modelagem dos dados.
-- [ ] Criação dos indicadores e dashboard.
-- [ ] Resultados e conclusões.
+- [x] Criação dos indicadores e dashboard.
+- [x] Publicação no serviço Power BI.
+- [ ] Consolidação dos resultados e conclusões.
