@@ -1,20 +1,24 @@
 # Evolução da Frota Brasileira (2021–2025)
 
+**[Baixar o dashboard em Power BI (.pbix)](https://github.com/GustavoVieir4/dashboard-frota-brasileira/raw/refs/heads/main/evolucao-frota-brasileira.pbix)**
+
 ## Sobre o projeto
 
 Projeto de **análise de dados e Business Intelligence** sobre a evolução da frota de veículos registrada no Brasil entre **dezembro de 2021 e dezembro de 2025**, com dados públicos da **Secretaria Nacional de Trânsito (Senatran)**.
 
-Os cinco arquivos anuais de **Frota por Município e Tipo** foram importados no Power BI e preparados no Power Query, com verificações de valores nulos, duplicidades e tipos de dados, consolidação das bases e criação dos relacionamentos.
+Os dados dos cinco arquivos anuais de **Frota por Município e Tipo** foram preparados e consolidados no Power Query. A versão para download inclui os dados de cada ano com cabeçalhos padronizados, além dos relacionamentos e indicadores em DAX.
 
 ## Dashboard
 
-Relatório desenvolvido no Power BI com duas páginas: **Evolução da Frota** e **Ranking Municipal**. Os resumos visuais abaixo foram produzidos a partir dos resultados das planilhas originais; não são capturas de tela do relatório.
+Abra o PBIX no Power BI Desktop para explorar as duas páginas. O arquivo inclui os dados públicos de dezembro de 2021 a dezembro de 2025.
 
-![Evolução da frota brasileira](imagens/evolucao-frota.svg)
+### Evolução da Frota
 
-![Ranking municipal](imagens/ranking-municipal.svg)
+![Captura da página Evolução da Frota, com totais e crescimento por tipo de veículo](imagens/evolucao-da-frota.png)
 
-O relatório interativo foi publicado no serviço Power BI em 07/12/2026, mas exige autenticação e permissões. O arquivo PBIX para download e as capturas do relatório ainda serão adicionados ao repositório.
+### Ranking Municipal
+
+![Captura da página Ranking Municipal, com as maiores frotas municipais e a posição das capitais](imagens/ranking-municipal.png)
 
 ## Resultados e conclusões
 
@@ -76,6 +80,5 @@ O Distrito Federal foi tratado separadamente. Os totais de cada registro municip
 - [x] Definição do projeto e coleta dos dados.
 - [x] Tratamento, consolidação e modelagem dos dados.
 - [x] Criação dos indicadores e dashboard.
-- [x] Publicação no serviço Power BI.
 - [x] Consolidação dos resultados e conclusões.
-- [ ] Inclusão do PBIX final e das capturas do Power BI no GitHub.
+- [x] Publicação do PBIX e das capturas do Power BI no GitHub.
