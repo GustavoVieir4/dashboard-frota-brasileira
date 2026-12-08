@@ -8,14 +8,36 @@ Os cinco arquivos anuais de **Frota por Município e Tipo** foram importados no 
 
 ## Dashboard
 
-[**Abrir relatório no Power BI**](https://app.powerbi.com/groups/me/reports/d24ef774-0635-4c49-8bdd-d7179c29a76c)
+Relatório desenvolvido no Power BI com duas páginas: **Evolução da Frota** e **Ranking Municipal**. Os resumos visuais abaixo foram produzidos a partir dos resultados das planilhas originais; não são capturas de tela do relatório.
 
-Publicado em **7 de dezembro de 2026**, no espaço de trabalho pessoal do Power BI. O endereço é do serviço Power BI e o acesso depende de autenticação e das permissões da conta; não é um link público de “Publicar na Web”.
+![Evolução da frota brasileira](imagens/evolucao-frota.svg)
 
-O relatório possui duas páginas:
+![Ranking municipal](imagens/ranking-municipal.svg)
 
-- **Evolução da Frota:** acompanhamento da frota no período e comparação por tipo de veículo, com indicadores em DAX.
-- **Ranking Municipal:** maiores frotas municipais de 2025, filtro por UF e comparação entre as capitais e os municípios líderes.
+O relatório interativo foi publicado no serviço Power BI em 07/12/2026, mas exige autenticação e permissões. O arquivo PBIX para download e as capturas do relatório ainda serão adicionados ao repositório.
+
+## Resultados e conclusões
+
+A frota registrada aumentou de **111.446.870** veículos em dezembro de 2021 para **129.102.214** em dezembro de 2025: crescimento de **17.655.344 veículos (+15,84%)**.
+
+| Ano | Frota registrada |
+| --- | ---: |
+| 2021 | 111.446.870 |
+| 2022 | 115.116.532 |
+| 2023 | 119.227.657 |
+| 2024 | 123.974.520 |
+| 2025 | 129.102.214 |
+
+**Crescimento por tipo de veículo:** os automóveis apresentaram o maior aumento absoluto (+5.381.596; +9,08%), seguidos pelas motocicletas (+5.165.997; +20,89%). A categoria Outros apresentou o maior crescimento percentual (+1.311,16%), de 23.437 para 330.734 veículos. A elevada variação relativa deve ser interpretada considerando a base inicial reduzida e possíveis mudanças de classificação, não demonstradas pelos dados agregados.
+
+**Ranking municipal:** em dezembro de 2025, 24 das 26 capitais estaduais (92,31%) possuíam a maior frota de seu estado. As exceções foram:
+
+| UF | Município líder | Frota do líder | Capital | Frota da capital | Posição da capital |
+| --- | --- | ---: | --- | ---: | ---: |
+| ES | Vila Velha | 286.042 | Vitória | 223.530 | 3ª |
+| SC | Joinville | 516.954 | Florianópolis | 431.673 | 2ª |
+
+O Distrito Federal foi tratado separadamente. Os totais de cada registro municipal foram conferidos com a soma dos 21 tipos de veículo nas cinco planilhas. Os resultados acima foram calculados diretamente a partir das fontes originais, sem cruzamento de nomes municipais entre anos.
 
 ## Perguntas da análise
 
@@ -55,4 +77,5 @@ O relatório possui duas páginas:
 - [x] Tratamento, consolidação e modelagem dos dados.
 - [x] Criação dos indicadores e dashboard.
 - [x] Publicação no serviço Power BI.
-- [ ] Consolidação dos resultados e conclusões.
+- [x] Consolidação dos resultados e conclusões.
+- [ ] Inclusão do PBIX final e das capturas do Power BI no GitHub.
